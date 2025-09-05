@@ -14,6 +14,14 @@
     "fecha": "01/09/2025",
     "resumen": "El nuevo iPhone llega con mejoras en batería, cámara y un chip más potente para experiencias inmersivas.",
     "enlace": "https://apple.com"
+  },
+  {
+    "id": 3,
+    "titulo": "Microsoft presenta novedades en Windows 12",
+    "imagen": "https://images.unsplash.com/photo-1587613754491-7a5e3d8a1f4b",
+    "fecha": "28/08/2025",
+    "resumen": "Windows 12 incluirá integración nativa con inteligencia artificial y mayor personalización de la interfaz.",
+    "enlace": "https://microsoft.com"
   }
 ]
 
