@@ -22,6 +22,14 @@
     "fecha": "28/08/2025",
     "resumen": "Windows 12 incluirá integración nativa con inteligencia artificial y mayor personalización de la interfaz.",
     "enlace": "https://microsoft.com"
+  },
+  {
+    "id": 4,
+    "titulo": "Tesla revoluciona con nuevo modelo autónomo",
+    "imagen": "https://images.unsplash.com/photo-1502877338535-766e1452684a",
+    "fecha": "25/08/2025",
+    "resumen": "Tesla lanza un vehículo totalmente autónomo con mejoras en seguridad y conducción asistida por IA.",
+    "enlace": "https://tesla.com"
   }
 ]
 
