@@ -6,6 +6,14 @@
     "fecha": "04/09/2025",
     "resumen": "OpenAI presenta su modelo más avanzado de inteligencia artificial, con mejoras en razonamiento y eficiencia.",
     "enlace": "https://openai.com"
+  },
+  {
+    "id": 2,
+    "titulo": "Apple anuncia nuevo iPhone",
+    "imagen": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "fecha": "01/09/2025",
+    "resumen": "El nuevo iPhone llega con mejoras en batería, cámara y un chip más potente para experiencias inmersivas.",
+    "enlace": "https://apple.com"
   }
 ]
 
