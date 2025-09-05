@@ -19,5 +19,12 @@ const { titulo, imagen, fecha, resumen, enlace } = noticia.data;
   />
   <h3 class="text-xl font-bold">{titulo}</h3>
   <p class="text-sm text-gray-500">📅 {fecha}</p>
-  <p class="mt-2 text-sm">{resumen}</p>
+  <p class="my-2 text-sm">{resumen}</p>
+  <a
+    target="_blank"
+    rel="noopener noreferrer"
+    href={enlace}
+    class="w-fit rounded-md font-semibold text-neutral-100 mx-auto px-4 py-1 bg-indigo-500 hover:bg-indigo-700 transition-colors cursor-pointer"
+    >Leer Noticia</a
+  >
 </article>
