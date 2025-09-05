@@ -3,7 +3,7 @@ import Welcome from "../components/Welcome.astro";
 import Layout from "../layouts/Layout.astro";
 import Card from "../components/Card.astro";
 import { getCollection, type CollectionEntry } from "astro:content";
-const recetas: CollectionEntry<"recetas">[] = await getCollection("recetas");
+const noticias: CollectionEntry<"noticias">[] = await getCollection("noticias");
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
@@ -11,13 +11,13 @@ const recetas: CollectionEntry<"recetas">[] = await getCollection("recetas");
 
 <Layout>
   <h4 class="text-4xl font-semibold mt-20 mb-10 text-center text-blue-500">
-    Recetas Hechas Con Mucho Amor
+    Noticias de las buenas
   </h4>
 
   <div class="grid grid-cols-1 justify-items-center w-5xl mx-auto">
     {
-      recetas.map(function (receta) {
-        return <Card receta={receta} />;
+      noticias.map(function (noticia) {
+        return <Card noticia={noticia} />;
       })
     }
   </div>
